@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Master Prompt - Unlock AI Potential</title>
+    
+    <!-- Tailwind CSS (Styling) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome (Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind Config for Custom Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        neon: {
+                            purple: '#b026ff',
+                            cyan: '#00f2ea',
+                            pink: '#ff0055',
+                        },
+                        dark: {
+                            bg: '#050505',
+                            card: '#111111',
+                            border: '#222222'
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS for specific effects -->
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            overflow-x: hidden; /* Prevents horizontal scrollbar */
+        }
+        
+        .gradient-text {
+            background: linear-gradient(to right, #b026ff, #00f2ea);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* The glowing background effect behind the hero */
+        .hero-glow {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(176,38,255,0.15) 0%, rgba(0,0,0,0) 70%);
+            top: -100px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .glass-card {
+            background: rgba(17, 17, 17, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-card border-b-0 border-b-dark-border/50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter">
+                PROMPT<span class="text-neon-cyan">MASTER</span>
+            </div>
+            <button onclick="openModal()" class="bg-white text-black px-6 py-2 rounded-full font-bold hover:bg-gray-200 transition transform hover:scale-105">
+                Get Access
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-40 pb-20 lg:pt-56 lg:pb-32 px-6">
+        <div class="hero-glow"></div>
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="inline-block px-4 py-1.5 rounded-full border border-neon-purple/30 bg-neon-purple/10 text-neon-purple font-medium text-sm mb-6 animate-pulse-slow">
+                ✨ Unlock the God Mode of AI
+            </div>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight mb-8">
+                Stop Guessing. <br> Start <span class="gradient-text">Dominating.</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+                Most people get mediocre results because they use mediocre prompts. 
+                Get the single <strong>Master Prompt</strong> that forces GPT-4, Claude, and Gemini to output expert-level work every single time.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <button onclick="openModal()" class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-neon-purple to-neon-pink rounded-full font-bold text-lg shadow-lg shadow-neon-purple/25 hover:shadow-neon-purple/50 transition transform hover:-translate-y-1">
+                    Get The Prompt - $10
+                </button>
+                <p class="text-sm text-gray-500 mt-4 sm:mt-0 sm:ml-4"><i class="fa-solid fa-lock mr-1"></i> Instant Download</p>
+            </div>
+            
+            <p class="mt-6 text-sm text-gray-500">
+                <span class="line-through text-gray-600">$97 Value</span> &nbsp;•&nbsp; Limited time offer
+            </p>
+        </div>
+    </header>
+
+    <!-- The Problem / Solution -->
+    <section class="py-20 bg-dark-card border-y border-dark-border">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Why your AI outputs <span class="text-neon-pink">suck.</span></h2>
+                    <p class="text-gray-400 mb-4">
+                        You type a request, and AI gives you a generic, robotic, "fluffy" answer. You spend 20 minutes tweaking it, and it's still not right.
+                    </p>
+                    <p class="text-gray-400 mb-8">
+                        That's not the AI's fault. It's the prompt. Without the right structure, context, and constraints, you're just guessing.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-xmark text-red-500 text-xl"></i>
+                            <span class="text-gray-300">Wasting hours rewriting generic text</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-xmark text-red-500 text-xl"></i>
+                            <span class="text-gray-300">Hallucinations and false info</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-neon-cyan to-neon-purple opacity-20 blur-2xl rounded-full"></div>
+                    <div class="relative glass-card p-8 rounded-2xl border border-neon-cyan/30">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="text-neon-cyan font-bold tracking-widest uppercase text-sm">With Master Prompt</div>
+                            <i class="fa-solid fa-robot text-neon-cyan"></i>
+                        </div>
+                        <div class="space-y-3 font-mono text-sm text-gray-300">
+                            <p class="opacity-50">// User Input</p>
+                            <p class="text-white">"Write a sales email."</p>
+                            <p class="opacity-50 mt-4">// Output</p>
+                            <p class="text-green-400">"Subject: 3 ways to double your revenue [Data Backed]..."</p>
+                        </div>
+                        <div class="mt-6 text-center">
+                            <span class="text-xs font-bold text-white bg-green-500/20 px-3 py-1 rounded-full border border-green-500/50">
+                                10x Better Quality
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="py-24 px-6 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Don't Pay for "Courses"</h2>
+                <p class="text-xl text-gray-400">Why spend hundreds on theory when you just need the tool?</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-0 bg-dark-card border border-dark-border rounded-3xl overflow-hidden shadow-2xl">
+                
+                <!-- Competitor A -->
+                <div class="p-8 border-b md:border-b-0 md:border-r border-dark-border flex flex-col items-center text-center opacity-50 hover:opacity-100 transition duration-300">
+                    <h3 class="text-gray-400 font-bold mb-2">The "AI Guru" Course</h3>
+                    <div class="text-2xl font-bold line-through text-red-500 mb-6">$297.00</div>
+                    <ul class="space-y-4 text-sm text-gray-500 mb-8">
+                        <li><i class="fa-solid fa-video mb-1 block"></i> 10 Hours of video</li>
+                        <li><i class="fa-solid fa-hourglass-half mb-1 block"></i> Takes weeks</li>
+                    </ul>
+                    <span class="text-xs uppercase tracking-widest text-red-500 font-bold">Expensive</span>
+                </div>
+
+                <!-- Competitor B -->
+                <div class="p-8 border-b md:border-b-0 md:border-r border-dark-border flex flex-col items-center text-center opacity-50 hover:opacity-100 transition duration-300">
+                    <h3 class="text-gray-400 font-bold mb-2">Monthly Tools</h3>
+                    <div class="text-2xl font-bold text-gray-300 mb-6">$29/mo</div>
+                    <ul class="space-y-4 text-sm text-gray-500 mb-8">
+                        <li><i class="fa-solid fa-credit-card mb-1 block"></i> Recurring billing</li>
+                        <li><i class="fa-solid fa-ban mb-1 block"></i> Subscription</li>
+                    </ul>
+                    <span class="text-xs uppercase tracking-widest text-gray-500 font-bold">Drains Wallet</span>
+                </div>
+
+                <!-- YOUR PRODUCT -->
+                <div class="p-8 bg-gradient-to-b from-neon-purple/10 to-transparent flex flex-col items-center text-center relative transform scale-105 z-10 border border-neon-purple/50 shadow-[0_0_30px_rgba(176,38,255,0.15)]">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-neon-cyan to-neon-purple"></div>
+                    <div class="bg-neon-purple text-white text-xs font-bold px-3 py-1 rounded-full absolute -top-3">BEST VALUE</div>
+                    
+                    <h3 class="text-white font-extrabold text-xl mb-2 mt-4">The Master Prompt</h3>
+                    <div class="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-neon-cyan to-neon-purple mb-6">$10</div>
+                    <ul class="space-y-4 text-sm text-gray-300 mb-8 w-full">
+                        <li class="flex items-center justify-center gap-2"><i class="fa-solid fa-bolt text-yellow-400"></i> Instant Copy-Paste</li>
+                        <li class="flex items-center justify-center gap-2"><i class="fa-solid fa-infinity text-blue-400"></i> Lifetime Use</li>
+                    </ul>
+                    <button onclick="openModal()" class="w-full py-3 rounded-lg bg-white text-black font-bold hover:bg-gray-200 transition">Buy Now</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-center text-3xl font-bold mb-12">What people are saying</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 mb-4">"I cancelled my $49/mo copywriting tool subscription. This prompt does a better job in seconds."</p>
+                    <div class="text-sm font-bold">- Sarah J.</div>
+                </div>
+                <!-- Review 2 -->
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 mb-4">"Cheaper than lunch, smarter than a degree. If you use ChatGPT, you need this."</p>
+                    <div class="text-sm font-bold">- Alex R.</div>
+                </div>
+                <!-- Review 3 -->
+                <div class="glass-card p-6 rounded-xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 mb-4">"The output structure is insane. I use it for emails, blog posts, even coding help."</p>
+                    <div class="text-sm font-bold">- Mike T.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Footer -->
+    <footer class="py-24 px-6 text-center relative overflow-hidden">
+        <div class="max-w-2xl mx-auto relative z-10">
+            <h2 class="text-4xl font-bold mb-6">Ready to upgrade your brain?</h2>
+            <button onclick="openModal()" class="w-full sm:w-auto px-12 py-4 bg-white text-black font-extrabold text-xl rounded-full hover:scale-105 transition shadow-[0_0_20px_rgba(255,255,255,0.3)]">
+                Buy Now - $10
+            </button>
+            <p class="mt-8 text-sm text-gray-600">&copy; 2024 PromptMaster. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Payment Modal (Simulation) -->
+    <div id="paymentModal" class="fixed inset-0 bg-black/90 backdrop-blur-sm z-[100] hidden flex items-center justify-center opacity-0 transition-opacity duration-300">
+        <div class="bg-dark-card border border-dark-border p-8 rounded-2xl max-w-md w-full mx-4 relative transform scale-95 transition-transform duration-300" id="modalContent">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-500 hover:text-white"><i class="fa-solid fa-xmark text-xl"></i></button>
+            
+            <div class="text-center mb-6">
+                <div class="text-xl font-bold">Checkout</div>
+                <div class="text-sm text-gray-400">The Master Prompt</div>
+            </div>
+
+            <div class="flex justify-between items-center py-4 border-y border-dark-border mb-6">
+                <span class="text-gray-300">Total</span>
+                <span class="text-2xl font-bold text-white">$10.00</span>
+            </div>
+
+            <div class="space-y-3">
+                <button class="w-full bg-[#635BFF] hover:bg-[#534be0] text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition">
+                    <i class="fa-brands fa-stripe text-xl"></i> Pay with Card
+                </button>
+                <button class="w-full bg-[#FFC439] hover:bg-[#f0b52d] text-black font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition">
+                    <i class="fa-brands fa-paypal text-xl"></i> PayPal
+                </button>
+            </div>
+            
+            <p class="text-xs text-center text-gray-600 mt-6">
+                <i class="fa-solid fa-lock"></i> 128-bit SSL Secured
+            </p>
+        </div>
+    </div>
+
+    <!-- JavaScript for Modal Interaction -->
+    <script>
+        const modal = document.getElementById('paymentModal');
+        const modalContent = document.getElementById('modalContent');
+
+        function openModal() {
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalContent.classList.remove('scale-95');
+                modalContent.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeModal() {
+            modal.classList.add('opacity-0');
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        // Close modal if clicking outside
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
